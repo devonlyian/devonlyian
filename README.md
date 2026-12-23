@@ -20,8 +20,4 @@ always looking for dreams and happiness. ✨
 
 <h3 align="center">•••</h3>
 
-<p align="center">
-  <a href="https://ianonly.dev"><img src="https://img.shields.io/badge/Portfolio-ianonly.dev-4D96FF?style=flat-square&logo=googlechrome&logoColor=white"/></a>
-</p>
-
 ![footer](https://capsule-render.vercel.app/api?type=slice&color=4D96FF&height=150&section=footer)
